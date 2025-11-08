@@ -1,0 +1,46 @@
+{
+  "admin": {
+    "email": "admin@fractal.gov.pe",
+    "password": "Admin1234@Fractal",
+    "mfa_enabled": true,
+    "name": "Administrador Sistema",
+    "role": "admin"
+  },
+  "authorized_officials": [
+    {
+      "email": "juan@mef.gob.pe",
+      "password": "Mef2024@Secure",
+      "name": "Juan Pérez",
+      "institution": "Ministerio de Economía y Finanzas",
+      "role": "official"
+    },
+    {
+      "email": "ana@contraloria.gob.pe",
+      "password": "Contra2024@Secure",
+      "name": "Ana García",
+      "institution": "Contraloría General de la República",
+      "role": "official"
+    },
+    {
+      "email": "carlos@pcm.gob.pe",
+      "password": "Pcm2024@Secure",
+      "name": "Carlos Rodríguez",
+      "institution": "Presidencia del Consejo de Ministros",
+      "role": "official"
+    }
+  ],
+  "test_users": {
+    "citizen": {
+      "dni": "12345678",
+      "password": "Citizen123@",
+      "name": "María López",
+      "district": "Lima"
+    },
+    "validator": {
+      "email": "validator@test.com",
+      "password": "Validator123@",
+      "name": "Pedro Sánchez",
+      "validatorType": "civil_engineer"
+    }
+  }
+}
